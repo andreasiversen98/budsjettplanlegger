@@ -40,28 +40,28 @@ function updateView() {
     <h3>Legg til inntekt</h3>
     
     <input 
-      placeholder="Beskrivelse"
-      value="${model.viewState.incomeDescription}"
-      oninput="model.viewState.incomeDescription = this.value"
+        placeholder="Beskrivelse"
+        value="${model.viewState.incomeDescription}"
+        oninput="model.viewState.incomeDescription = this.value"
     >
     <input 
-      type="number" placeholder="Beløp"
-      value="${model.viewState.incomeAmount}"
-      oninput="model.viewState.incomeAmount = this.value"
+        type="number" placeholder="Beløp"
+        value="${model.viewState.incomeAmount}"
+        oninput="model.viewState.incomeAmount = this.value"
     >
     <button onclick="addEntry('income')">Legg til</button>
 
     <h3>Legg til utgift</h3>
     
     <input 
-      placeholder="Beskrivelse" 
-      value="${model.viewState.expenseCategory}"
-      oninput="model.viewState.expenseCategory = this.value"
+        placeholder="Beskrivelse" 
+        value="${model.viewState.expenseCategory}"
+        oninput="model.viewState.expenseCategory = this.value"
     >
     <input 
-      type="number" placeholder="Beløp"
-      value="${model.viewState.expenseAmount}"
-      oninput="model.viewState.expenseAmount = this.value"
+        type="number" placeholder="Beløp"
+        value="${model.viewState.expenseAmount}"
+        oninput="model.viewState.expenseAmount = this.value"
     >
     <button onclick="addEntry('expense')">Legg til</button>
   `;
